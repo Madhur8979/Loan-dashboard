@@ -16,12 +16,12 @@ The goal is to present a professional, interview‑ready dashboard and a reprodu
 ### Pages
 - **Page 1 → Portfolio Overview & KPIs**
   - KPI cards: Total Loan Amount, Average Interest Rate, Default Rate, Borrower Count
-  - Charts: Loan Amount by Grade, Default Rate by Grade, Loan Amount Trend
+  - Charts: Number of Loan by Grade, Number of  Loan by term, Number of Loan by Month
 - **Page 2 → Borrower Profile & Loan Purpose Analysis**
   - Income Distribution (Normal vs High Income)
   - Employment Length
   - Home Ownership vs Grade (100% stacked bar)
-  - Loan Purpose Breakdown (treemap)
+  - Loan Purpose Breakdown (Pie chart)
 
 ### Screenshots
 ![Portfolio Overview](dashboard/exports/page1_portfolio.png)
@@ -30,8 +30,8 @@ The goal is to present a professional, interview‑ready dashboard and a reprodu
 ---
 
 ## Data Flow
-- **Raw Data:** `/data/raw/loan_data_raw.csv` (untouched source file)
-- **Processed Data:** `/data/processed/loan_data_dashboard.csv` (cleaned + engineered dataset)
+- **Raw Data:** `/data/raw/new_file.xlsx` (untouched source file)
+- **Processed Data:** `/data/processed/final_loan_dataset.xlsx` (cleaned + engineered dataset)
 - **Power BI Source:** Dashboard connects to processed dataset
 
 ---
@@ -42,7 +42,7 @@ The goal is to present a professional, interview‑ready dashboard and a reprodu
   - Visuals: histograms (income, loan amount), box plots, scatter plots
 - **Source Code Integration:**
   - `src/data_cleaning.py` → functions for missing values, type corrections, outlier flags
-  - `src/feature_engineering.py` → functions for engineered features (income buckets, employment length numeric, purpose encoding)
+  - `src/feature_engineering.py` → functions for engineered features (ratio columns and flags using existing columns)
 
 Future work:
 - Regression modeling on loan interest rates and borrower risk
