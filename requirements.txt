@@ -1,0 +1,12 @@
+# Core libraries
+pandas
+numpy
+
+# Visualization
+matplotlib
+
+# Modeling (future use)
+scikit-learn
+
+# Notebook environment
+jupyter

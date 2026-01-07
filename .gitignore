@@ -1,0 +1,31 @@
+# OS system files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+
+# Logs
+*.log
+
+# Data (exclude large raw/interim files)
+data/raw/*
+data/interim/*
+
+# Power BI temporary files
+*.tmp
+*.pbix~
+
+# Other temporary files
+*.swp
+*.swo
