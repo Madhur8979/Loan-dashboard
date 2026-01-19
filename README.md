@@ -101,5 +101,15 @@ Development Notes:
 - Clear commit messages for changes
 - Large raw data files excluded via .gitignore (only sample data committed)
 
+# Power BI Model Evaluation Dashboard
+
+
+### 🔹 Version 2 (v2.0)
+- Added **Prediction Modeling page**:
+  - Extended visuals to show regression modeling outputs
+  - Enhanced layout and folder structure for modular organization
+  - Improved navigation between pages
+- This version highlights **prediction modeling** in one project.
+
 
 
